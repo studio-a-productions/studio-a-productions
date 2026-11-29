@@ -4,11 +4,14 @@
 
   *doing stuff, probably...*
 
-  ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-  ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+  ![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
+  ![C++](https://img.shields.io/badge/_-00599C?style=flat-square&logo=cplusplus&logoColor=white&logoSize=auto)
   ![SDL2](https://img.shields.io/badge/SDL2-3276A8?style=flat-square)
   ![SDL3](https://img.shields.io/badge/SDL3-3276A8?style=flat-square)
   ![PlatformIO](https://img.shields.io/badge/PlatformIO-EF8200?style=flat-square&logo=platformio&logoColor=white)
+
+  [![itch.io](https://img.shields.io/badge/VibePaw-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://vibepaw.itch.io/)
+  
 </div>
 
 ---
@@ -17,42 +20,93 @@
 
 I'm StudA/VibePaw, independent developer interested in low-level programming & game-development.
 
-I often built things "from scratch".
+I often build things "from scratch".
 
 ## Projects
 
-[**Binary Factorium**](https://github.com/studio-a-productions/BinaryFactorium)
+### Binary Factorium
+
+[![Binary Factorium](https://img.shields.io/badge/project-Binary_Factorium-blue?style=flat-square)](https://github.com/studio-a-productions/BinaryFactorium) 
+![In development](https://img.shields.io/badge/In_development-22863A?style=flat-square) 
+![Open source](https://img.shields.io/badge/Open_source-238636?style=flat-square&logo=opensourceinitiative&logoColor=white)
+
+![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
+![C++](https://img.shields.io/badge/_-00599C?style=flat-square&logo=cplusplus&logoColor=white&logoSize=auto)
+![SDL3](https://img.shields.io/badge/SDL3-3276A8?style=flat-square)
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
 A work in progress game for the Fri3d Camp badges
 
 
 
-**myos**
+### myos
+
+![Coming sometime](https://img.shields.io/badge/Repo-Coming_sometime-0075CA?style=flat-square)
+![Planned](https://img.shields.io/badge/Satus_-Planned-007F80?style=flat-square)
+
+![No dependencies](https://img.shields.io/badge/No_dependencies-238636?style=flat-square)
+![x86_64](https://img.shields.io/badge/x86__64-555555?style=flat-square)
 
 A from-scratch OS (experimental/private currently under [org-myos](https://github.com/org-myos))
 
 
 
-**Don't Freak Out**
+### Don't Freak Out
+
+![Private](https://img.shields.io/badge/Private-555555?style=flat-square&logo=github&logoColor=white)
+![In development](https://img.shields.io/badge/Satus_-In_development-22863A?style=flat-square)
+![Steam](https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white)
+![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)
+
+![C](https://img.shields.io/badge/_-A8B9CC?style=flat-square&logo=c&logoColor=black&logoSize=auto)
+![C++](https://img.shields.io/badge/_-00599C?style=flat-square&logo=cplusplus&logoColor=white&logoSize=auto)
+![OpenGL](https://img.shields.io/badge/_-5586A4?style=flat-square&logo=opengl&logoColor=white&logoSize=auto)
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
 2D game from scratch to be released on Steam & Itch.io
 
 
 
-[**CIMDEV**](https://github.com/studio-a-productions/CIMDEV) **ABANDONED**
+### CIMDEV
+
+[![CIMDEV](https://img.shields.io/badge/project-CIMDEV-blue?style=flat-square)](https://github.com/studio-a-productions/CIMDEV) 
+![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
+
+![C](https://img.shields.io/badge/_-A8B9CC?style=flat-square&logo=c&logoColor=black&logoSize=auto)
+![No dependencies](https://img.shields.io/badge/No_dependencies-238636?style=flat-square)
 
 *old C-api experiment*
 
-[**Fluid-C-im**](https://github.com/studio-a-productions/Fluid-C-im) **ABANDONED**
+### Fluid-C-im
+
+[![Fluid-C-im](https://img.shields.io/badge/project-Fluid--C--im-blue?style=flat-square)](https://github.com/studio-a-productions/Fluid-C-im)
+![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![SDL2](https://img.shields.io/badge/SDL2-3276A8?style=flat-square)
 
 *old sdl2 experiment*
 
-[**Proton-Engine**](https://github.com/studio-a-productions/Proton-Engine-Mirror) **ABANDONED**
+### Proton-Engine
+
+[![Proton-Engine](https://img.shields.io/badge/project-Proton--Engine-blue?style=flat-square)](https://github.com/studio-a-productions/Proton-Engine-Mirror) 
+![Discontinued](https://img.shields.io/badge/Status_Discontinued-CB2431?style=flat-square)
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
 *Inspired by* [***jdah***](https://github.com/jdah)'s *game series, abandoned for now, though ideas of jdah carry over to `Don't Freak Out`*
 
+### Bureau's Descent
 
+[![Bureau's Descent](https://img.shields.io/badge/Bureau's_Descent-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://vibepaw.itch.io/first-horror-game) 
+![On hold](https://img.shields.io/badge/Status_-On_hold-B88700?style=flat-square) / ![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
 
-[Bureau's Descent](https://vibepaw.itch.io/first-horror-game) **HOLD/ABANDONED**
+![Unity](https://img.shields.io/badge/Unity-333333?style=flat-square&logo=unity&logoColor=white)
 
 *A game built in 3 weeks in my free time for halloween. First ever unity game (and pretty bad).*
 
