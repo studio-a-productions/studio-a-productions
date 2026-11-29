@@ -18,7 +18,7 @@
 
 ## About
 
-I'm StudA/VibePaw, independent developer interested in low-level programming & game-development.
+I'm StudA/VibePaw, an independent developer interested in low-level programming & game development.
 
 I often build things "from scratch".
 
@@ -33,7 +33,6 @@ I often build things "from scratch".
 ![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 ![C++](https://img.shields.io/badge/_-00599C?style=flat-square&logo=cplusplus&logoColor=white&logoSize=auto)
 ![SDL3](https://img.shields.io/badge/SDL3-3276A8?style=flat-square)
-
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
@@ -61,10 +60,9 @@ A from-scratch OS (experimental/private currently under [org-myos](https://githu
 ![Steam](https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white)
 ![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)
 
-![C](https://img.shields.io/badge/_-A8B9CC?style=flat-square&logo=c&logoColor=black&logoSize=auto)
+![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 ![C++](https://img.shields.io/badge/_-00599C?style=flat-square&logo=cplusplus&logoColor=white&logoSize=auto)
 ![OpenGL](https://img.shields.io/badge/_-5586A4?style=flat-square&logo=opengl&logoColor=white&logoSize=auto)
-
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
@@ -77,7 +75,7 @@ A from-scratch OS (experimental/private currently under [org-myos](https://githu
 [![CIMDEV](https://img.shields.io/badge/project-CIMDEV-blue?style=flat-square)](https://github.com/studio-a-productions/CIMDEV) 
 ![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
 
-![C](https://img.shields.io/badge/_-A8B9CC?style=flat-square&logo=c&logoColor=black&logoSize=auto)
+![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 ![No dependencies](https://img.shields.io/badge/No_dependencies-238636?style=flat-square)
 
 *old C-api experiment*
@@ -87,7 +85,7 @@ A from-scratch OS (experimental/private currently under [org-myos](https://githu
 [![Fluid-C-im](https://img.shields.io/badge/project-Fluid--C--im-blue?style=flat-square)](https://github.com/studio-a-productions/Fluid-C-im)
 ![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 ![SDL2](https://img.shields.io/badge/SDL2-3276A8?style=flat-square)
 
 *old sdl2 experiment*
@@ -97,7 +95,7 @@ A from-scratch OS (experimental/private currently under [org-myos](https://githu
 [![Proton-Engine](https://img.shields.io/badge/project-Proton--Engine-blue?style=flat-square)](https://github.com/studio-a-productions/Proton-Engine-Mirror) 
 ![Discontinued](https://img.shields.io/badge/Status_Discontinued-CB2431?style=flat-square)
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 
 *Inspired by* [***jdah***](https://github.com/jdah)'s *game series, abandoned for now, though ideas of jdah carry over to `Don't Freak Out`*
 
