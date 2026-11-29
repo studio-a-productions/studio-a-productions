@@ -22,23 +22,40 @@ I often built things "from scratch".
 ## Projects
 
 [**Binary Factorium**](https://github.com/studio-a-productions/BinaryFactorium)
+
 A work in progress game for the Fri3d Camp badges
 
+
+
 **myos**
+
 A from-scratch OS (experimental/private currently under [org-myos](https://github.com/org-myos))
+
+
 
 **Don't Freak Out**
 2D game from scratch to be released on Steam & Itch.io
 
+
+
 [**CIMDEV**](https://github.com/studio-a-productions/CIMDEV) **ABANDONED**
+
 *old C-api experiment*
+
 [**Fluid-C-im**](https://github.com/studio-a-productions/Fluid-C-im) **ABANDONED**
+
 *old sdl2 experiment*
+
 [**Proton-Engine**](https://github.com/studio-a-productions/Proton-Engine-Mirror) **ABANDONED**
+
 *Inspired by* [***jdah***](https://github.com/jdah)'s *game series, abandoned for now, though ideas of jdah carry over to `Don't Freak Out`*
 
+
+
 [Bureau's Descent](https://vibepaw.itch.io/first-horror-game) **HOLD/ABANDONED**
+
 *A game built in 3 weeks in my free time for halloween. First ever unity game (and pretty bad).*
+
 *Leason learned: never use unity :D*
 
 <!--
