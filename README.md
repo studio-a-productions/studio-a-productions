@@ -6,6 +6,7 @@
   ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
   ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
   ![SDL2](https://img.shields.io/badge/SDL2-3276A8?style=flat-square)
+  ![SDL3](https://img.shields.io/badge/SDL3-3276A8?style=flat-square)
   ![PlatformIO](https://img.shields.io/badge/PlatformIO-EF8200?style=flat-square&logo=platformio&logoColor=white)
 </div>
 ---
