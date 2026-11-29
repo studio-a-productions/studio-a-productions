@@ -93,7 +93,7 @@ A from-scratch OS (experimental/private currently under [org-myos](https://githu
 ### Proton-Engine
 
 [![Proton-Engine](https://img.shields.io/badge/project-Proton--Engine-blue?style=flat-square)](https://github.com/studio-a-productions/Proton-Engine-Mirror) 
-![Discontinued](https://img.shields.io/badge/Status_Discontinued-CB2431?style=flat-square)
+![Discontinued](https://img.shields.io/badge/Status_-Discontinued-CB2431?style=flat-square)
 
 ![C](https://img.shields.io/badge/_-555555?style=flat-square&logo=c&logoColor=white&logoSize=auto)
 
